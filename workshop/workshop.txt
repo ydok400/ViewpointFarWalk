@@ -32,6 +32,9 @@ description=Only the first player (player 1) is supported. Splitscreen and multi
 description=
 description=Thanks to the authors of Viewpoint and ZombieBuddy, which this add-on builds on.
 description=
+description=[h2]Source code[/h2]
+description=The source is on GitHub under the MIT license, with each version's jar on the Releases page: [url=https://github.com/ydok400/ViewpointFarWalk]github.com/ydok400/ViewpointFarWalk[/url]
+description=
 description=Workshop ID: 3850741577
 description=Mod ID: ViewpointFarWalk
 tags=Build 42;Interface;Misc;QoL
