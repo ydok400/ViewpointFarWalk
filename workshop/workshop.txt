@@ -1,0 +1,38 @@
+version=1
+title=Viewpoint Far Walk + Furniture Build Fix
+description=(Y: Default "walk to" key.  ESC: closes walk to.  F4: Default to fast forward.  Scroll: Change distance) << Quick control ref
+description=
+description=[h1]Viewpoint Far Walk + Furniture Build Fix[/h1]
+description=Long-distance [b]Walk To[/b] for [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3809306528]Viewpoint[/url]'s first-person view, with beams so you can see where you're going. On Build 42.23 it also gets building in Viewpoint's view working again: furniture, walls and every other build cursor.
+description=
+description=In Viewpoint, Walk To only reaches about 12 tiles, and the spot jumps around as you look up and down. This add-on fixes both:
+description=[list]
+description=[*][b]Aim by facing:[/b] the Walk To spot sits straight ahead of you, in the direction you face.
+description=[*][b]Distance by mouse wheel only:[/b] wheel up moves the spot further away and wheel down brings it closer, 3 tiles per notch, from 1.5 up to 80 tiles. Looking up or down never moves it.
+description=[*][b]Gold beam:[/b] while you're choosing a spot, a thin gold line stands on the square Walk To is pointing at.
+description=[*][b]Green beam:[/b] once you click, a blinking green square and a thin green line mark your destination until you get there or the walk is cancelled. Walls in front of it show only a faint ghost of the line.
+description=[/list]
+description=The spot starts 8 tiles ahead each time you open Walk To. Other build cursors (furniture, walls, etc.) keep Viewpoint's normal aiming.
+description=
+description=[h2]Requirements[/h2]
+description=[list]
+description=[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3809306528]Viewpoint[/url]
+description=[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853]ZombieBuddy[/url] (2.3.0 or newer), which loads this mod's Java code
+description=[/list]
+description=Build 42 (42.22 or newer). Load it after Viewpoint.
+description=
+description=[h2]Furniture build fix (Build 42.23)[/h2]
+description=42.23 removed a game event that Viewpoint (0.1.7.2) uses to place build cursors, so in its view every build cursor stayed red and could not be placed: Walk To, furniture, walls and the rest. Until Viewpoint updates for this, this add-on brings that event back, so building in the view works again for all of them, not only Walk To. On 42.22 it changes nothing here, and it steps aside once the game has the event again.
+description=
+description=[h2]About the Java code[/h2]
+description=This mod includes a small Java jar, loaded by ZombieBuddy. ZombieBuddy will ask you to approve it the first time. The jar is signed with ZombieBuddy's mod signing: the signature shows that the jar came from this uploader's key and hasn't been changed since. It does not by itself prove the code is safe, so only approve mods from authors you trust.
+description=
+description=[h2]Known limits[/h2]
+description=Only the first player (player 1) is supported. Splitscreen and multiplayer haven't been tested.
+description=
+description=Thanks to the authors of Viewpoint and ZombieBuddy, which this add-on builds on.
+description=
+description=Workshop ID: 3850741577
+description=Mod ID: ViewpointFarWalk
+tags=Build 42;Interface;Misc;QoL
+visibility=private

@@ -1,0 +1,7 @@
+# Build output; the built jar and its signature go on GitHub Releases, not in the repo.
+/build/
+/mod/ViewpointFarWalk/42/media/java/client/*.jar
+/mod/ViewpointFarWalk/42/media/java/client/*.zbs
+# Signing keys never belong here (build.sh reads the key from outside the repo).
+*.der
+*.pem
